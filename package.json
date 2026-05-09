@@ -1,0 +1,14 @@
+{
+  "name": "kutoa-api",
+  "version": "1.0.0",
+  "description": "Headless eligibility engine for Kenyan welfare groups",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
